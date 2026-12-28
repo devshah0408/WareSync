@@ -1,0 +1,11 @@
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Build & IDE files
+target/
+.settings/
+.classpath
+.project
+*.log
+
